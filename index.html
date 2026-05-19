@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>E-Commerce Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Mini E-Commerce Store</h1>
+
+<div class="products">
+
+<div class="card">
+<h2>Headphone</h2>
+<p>₹1500</p>
+<button onclick="addCart('Headphone',1500)">
+Add to Cart
+</button>
+</div>
+
+<div class="card">
+<h2>Smart Watch</h2>
+<p>₹3000</p>
+<button onclick="addCart('Smart Watch',3000)">
+Add to Cart
+</button>
+</div>
+
+<div class="card">
+<h2>Keyboard</h2>
+<p>₹1200</p>
+<button onclick="addCart('Keyboard',1200)">
+Add to Cart
+</button>
+</div>
+
+</div>
+
+<div class="cart">
+
+<h2>Cart</h2>
+
+<ul id="cart"></ul>
+
+<h3>
+
+Total:
+
+₹<span id="total">0</span>
+
+</h3>
+
+<button onclick="checkout()">
+
+Checkout
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
